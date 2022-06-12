@@ -14,9 +14,9 @@ In our project, we use 5 different geospatial aggregation methods. These are the
 The terms center and centroid have a variety of different meanings and formulas, depending on the writer and/or software package in which they are implemented. There are also specific measures used for polygons, point sets, and lines so we treat each separately below. Centers or centroids are provided in many GIS packages for multiple polygons and/or lines, and in such cases the combined location is typically computed in the same manner as for point sets, using the centers or centroids of the individual objects as the input points.
 
 The geometric center could be calculated differently depending on which data type it is applied (polygons, points, lines).
-<img src="https://postgis.net/docs/images/st_centroid02.png" width="100">
+<img src="https://github.com/dancingsushii/geo-specific-diffpriv/blob/main/utils/Screenshot%202022-06-12%20at%2017.38.26.png" width="100">
 
-Source: [PostGIS definition](https://github.com/dancingsushii/geo-specific-diffpriv/blob/main/utils/Screenshot%202022-06-12%20at%2017.38.26.png)
+Source: [PostGIS definition](https://postgis.net/docs/ST_Centroid.html)
 
 ## Bounding rectangle
 
