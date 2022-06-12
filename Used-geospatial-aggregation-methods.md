@@ -1,4 +1,3 @@
-# Used aggregation methods
 In our project, we use 5 different geospatial aggregation methods. These are the following:
 1) Geometric center
 2) Bounding rectangle
