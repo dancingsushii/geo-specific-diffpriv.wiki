@@ -16,7 +16,7 @@ The terms center and centroid have a variety of different meanings and formulas,
 The geometric center could be calculated differently depending on which data type it is applied (polygons, points, lines).
 <img src="https://postgis.net/docs/images/st_centroid02.png" width="100">
 
-Source: [PostGIS definition](https://postgis.net/docs/ST_Centroid.html)
+Source: [PostGIS definition](https://github.com/dancingsushii/geo-specific-diffpriv/blob/main/utils/Screenshot%202022-06-12%20at%2017.38.26.png)
 
 ## Bounding rectangle
 
