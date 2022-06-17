@@ -25,6 +25,12 @@ Source: [Bounding box definition](https://postgis.net/docs/ST_Extent.html),
 ## Clustering of points (DBSCAN)
 
 
+Source: [https://postgis.net/docs/ST_ClusterDBSCAN.html](DBSCAN clustering)
+
 ## Hexagons
 
+Source: [https://postgis.net/docs/ST_Hexagon.html](Hexagons)
+
 ## Aggregation per administrative units
+
+Source:
