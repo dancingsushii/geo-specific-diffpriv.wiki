@@ -25,7 +25,7 @@ Source: [Bounding box definition](https://postgis.net/docs/ST_Extent.html),
 ## Clustering of points (DBSCAN)
 
 
-Source: (DBSCAN clustering)[https://postgis.net/docs/ST_ClusterDBSCAN.html]
+Source: [DBSCAN clustering](https://postgis.net/docs/ST_ClusterDBSCAN.html)
 
 ## Hexagons
 
