@@ -29,7 +29,8 @@ Source: [https://postgis.net/docs/ST_ClusterDBSCAN.html](DBSCAN clustering)
 
 ## Hexagons
 
-Source: [https://postgis.net/docs/ST_Hexagon.html](Hexagons)
+Source: [Hexagons](https://postgis.net/docs/ST_Hexagon.html)
+
 
 ## Aggregation per administrative units
 
